@@ -96,9 +96,10 @@ W = 128
 H = 128
 
 # load an image
-images = ["coffee.png", "cat.png", "astronaut.png"]
+# images = ["coffee.png", "cat.png", "astronaut.png"]
+images = ["coffee.png"]
 # for N in [128, 1024, 4096]:
-for N in [256]:
+for N in [376]:
     for image_name in images:
         img_path = f"images/{image_name}"
         stem = os.path.splitext(os.path.basename(img_path))[0]   # "coffee"
